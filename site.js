@@ -16,10 +16,20 @@ const label=i=>items[i].short+' · '+items[i].title
 const local=!!window.localMovies
 const idx=local?Math.max(0,items.findIndex(e=>e.key===location.hash.slice(1))):Number(document.body.dataset.index)
 const saved=items.findIndex(e=>e.key===get('last'))
-if($('resume')&&saved>=0&&+get(items[saved].key)>3){
+function showResume(){
+ const saved=items.findIndex(e=>e.key===get('last'))
+ $('resume').replaceChildren()
+ if($('resume')&&saved>=0&&+get(items[saved].key)>3){
  const a=document.createElement('a')
  a.className='button';a.href=base+'episodes/season-'+items[saved].short[0]+'/index.html?episode='+items[saved].key
- a.textContent='Continue '+label(saved)+' at '+time(+get(items[saved].key));$('resume').append(a)
+ a.textContent=(get('format','video')==='audio'?'Continue listening':'Continue watching')+' · '+label(saved)+' at '+time(+get(items[saved].key))
+ $('resume').append(a)
+ }
+}
+if($('resume')){
+ showResume()
+ window.addEventListener('pageshow',showResume)
+ window.addEventListener('storage',showResume)
 }
 if($('q')){
  const script=document.createElement('script');script.src=base+'search-index.js'

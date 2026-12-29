@@ -37,3 +37,9 @@ summary{cursor:pointer;color:var(--mint);font-weight:650;padding:.45rem 0}detail
 .player input[type=radio]{width:1.15rem;height:1.15rem;accent-color:var(--mint)}
 [data-pick][aria-current=true]{outline:2px solid var(--sun)}
 
+
+.series-links{margin-top:1.25rem;gap:1rem}
+#resume:empty{display:none}
+#resume a{white-space:normal}
+#stage iframe{height:auto;min-height:200px}
+#stage a{display:inline-block;margin-top:.8rem}

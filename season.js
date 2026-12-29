@@ -15,6 +15,7 @@
  const requested=items.findIndex(e=>e.key===params.get('episode'))
  let i=belongs(requested)?requested:belongs(saved)&&+get(items[saved].key)>3?saved:items.findIndex((_,j)=>belongs(j))
  let mode=get('format','video'),player,api,version=0,ready=false,want=false,started=false,position=0,chapter=-1,trackURL
+ let waiting,failed=false,buffering=false
  const episode=()=>items[i],parts=()=>window.chapters[episode().key]
  const available=()=>preview?!!window.previewPaths?.[i]:/^[\w-]{11}$/.test(window.videoIds?.[episode().key]||'')
  const embedded=()=>mode==='video'&&!preview
@@ -27,6 +28,8 @@
    if(document.activeElement!==$('chapter'))$('chapter').value=c
    $('text').href=folder(i)+'transcript.html#part'+c
   }
+  const external=$('external')
+  if(external)external.href='https://www.youtube.com/watch?v='+videoIds[episode().key]+'&t='+Math.floor(position)+'s'
   $('clock').textContent=clock()
   const buttonText=want?'Pause':position>3?'Resume at '+time(position):'Play'
   if($('play').textContent!==buttonText)$('play').textContent=buttonText
@@ -36,10 +39,17 @@
   put(episode().key,position.toFixed(2));put('last',episode().key)
  }
  function sample(){
-  if(ready&&started){
+  if(ready&&started&&want&&!buffering){
    const t=embedded()?player.getCurrentTime():player.currentTime
    if(Number.isFinite(t))position=t
   }
+ }
+ function bufferingVideo(){
+  if(buffering)return
+  buffering=true
+  waiting=setTimeout(()=>{
+   if(buffering&&want)say('Waiting for YouTube at '+time(position)+'. You can switch to MP3 or open YouTube at this point.')
+  },6000)
  }
  function seek(t){
   const [m,s]=episode().duration.split(':').map(Number)
@@ -47,7 +57,7 @@
   if(ready){
    if(embedded()){
     if(!started&&!want)player.cueVideoById({videoId:videoIds[episode().key],startSeconds:position})
-    else player.seekTo(position,true)
+    else {if(want)bufferingVideo();player.seekTo(position,true)}
    }
    else player.currentTime=position
   }
@@ -76,6 +86,7 @@
   state(false);say('Press Play to continue '+label(i)+'.')
  }
  function play(){
+  if(failed){load(position,true);return}
   want=true;render()
   if(!ready)return
   skip()
@@ -87,6 +98,7 @@
  }
  function toggle(){
   if(!want){play();return}
+  sample();remember()
   if(ready)embedded()?player.pauseVideo():player.pause()
   state(false)
  }
@@ -96,6 +108,7 @@
   else say('Finished '+label(i)+'.')
  }
  function load(t,run){
+  clearTimeout(waiting);failed=false;buffering=false
   version++
   const live=version
   ready=false;started=false;want=run;position=t;chapter=-1
@@ -105,7 +118,7 @@
   if(trackURL)URL.revokeObjectURL(trackURL)
   $('stage').replaceChildren()
   $('visual').disabled=!available()
-  if(!preview)videoName.textContent=available()?'Watch on YouTube':'Watch on YouTube (illustrated video coming soon)'
+  if(!preview)$('videoName').textContent='Watch on YouTube'
   if(!available())mode='audio'
   $(mode==='video'?'visual':'sound').checked=true
   const e=episode(),r=e.ranges
@@ -118,7 +131,12 @@
   render()
   say(label(i)+' · '+(mode==='audio'?'Audio':'Video')+' · '+time(t)+(!available()?'. Video unavailable here.':''))
   const valid=fn=>(...args)=>{if(live===version)fn(...args)}
-  const fail=valid(()=>{state(false);say('Playback unavailable. Try the other format or download the MP3.')})
+  const fail=valid(error=>{
+   failed=true;clearTimeout(waiting);buffering=false
+   state(false)
+   say(embedded()?'YouTube playback failed. Choose MP3 to continue at '+time(position)+' or use the Watch on YouTube link.':'Playback unavailable. Try the other format or download the MP3.')
+   if(error?.data)console.warn('YouTube player error',error.data)
+  })
   const begin=valid(()=>{
    ready=true;speed()
    if(position>0&&!embedded())player.currentTime=position
@@ -139,19 +157,25 @@
    $('stage').append(p)
   }else{
    const id=videoIds[e.key],link=document.createElement('a'),slot=document.createElement('div')
-   link.href='https://www.youtube.com/watch?v='+id;link.textContent='Watch on YouTube'
+   link.id='external';link.href='https://www.youtube.com/watch?v='+id+'&t='+Math.floor(position)+'s';link.textContent='Watch on YouTube from here';link.setAttribute('aria-label','Watch on YouTube from here · '+e.title)
    $('stage').append(slot,link)
+   setTimeout(valid(()=>{if(!ready&&!failed)say('YouTube is taking longer than expected. Try the MP3 option or the Watch on YouTube link.')}),15000)
    api??=new Promise((resolve,reject)=>{
     window.onYouTubeIframeAPIReady=resolve
-    script('https://www.youtube.com/iframe_api').catch(reject)
+    script('https://www.youtube.com/iframe_api').catch(err=>{api=null;reject(err)})
    })
    api.then(valid(()=>{
-    player=new YT.Player(slot,{host:'https://www.youtube-nocookie.com',videoId:id,playerVars:{origin:location.origin,playsinline:1,start:Math.floor(position)},events:{
+    player=new YT.Player(slot,{host:'https://www.youtube-nocookie.com',videoId:id,playerVars:{origin:location.origin,playsinline:1,cc_lang_pref:'en',start:Math.floor(position)},events:{
      onReady:valid(()=>{player.getIframe().title=e.title+' · Chatbot Chronicles'
       if(position>0)player.cueVideoById({videoId:id,startSeconds:position})
       begin()}),
      onStateChange:valid(({data})=>{
-      if(data===1){state(true);speed()}
+      if(data===3){bufferingVideo();return}
+      clearTimeout(waiting);buffering=false
+      if(data===1){
+       if($('notice').textContent.startsWith('Waiting for YouTube')||$('notice').textContent.startsWith('YouTube is taking'))say('Playing '+label(i))
+       state(true);speed()
+      }
       if(data===2)state(false)
       if(data===0)finish()
      }),onError:fail,onAutoplayBlocked:valid(blocked)
@@ -207,7 +231,7 @@
   }
  })
  setInterval(()=>{
-  if(ready&&started&&want){
+  if(ready&&started&&want&&!buffering){
    sample()
    if(want)skip()
    if($('clock').textContent!==clock())render()
