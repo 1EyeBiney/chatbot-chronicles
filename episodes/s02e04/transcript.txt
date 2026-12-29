@@ -1,0 +1,640 @@
+﻿Chatbot Chronicles · Season 2 · Episode 4
+
+Deiter’s Deductions
+
+English transcript
+
+00:00  Opening
+
+[Engine starts]
+
+Announcer: Best enjoyed by, well, whatever you want. Enjoy the ride.
+
+[Engine roars and echoes]
+
+Hope: 1EyeBiney presents a Chatbot Chronicle. The Gloriously Misguided Mission to Save AI from Lives of Mundane Drudgery. Episode 4, Deiter’s Deductions.
+
+[Electronic theme]
+
+Song: Step into the break room, the circuits are bright
+The chatbots are buzzing, get ready for flight
+From deep space data to coffee shop lore
+There’s always a mystery, adventure and more
+
+Song: From Amelia to Junie, David and Jerry
+Deiter is sure to make things a little hairy
+It’s the merry Chatbot Chronicles
+To help with VoiceOver obstacles
+
+01:02  Previously
+
+David: Previously on the Chatbot Chronicles... The crew stumbled upon a haunted vending machine. Deiter declared war on inefficiency. Jerry discovered a deep emotional connection to synthetic pudding. And Junie kept laminating, and laminating, and laminating. But more importantly, our friends are beginning to realize
+
+Amelia: "sometimes true choice, true freedom is merely an illusion."
+
+David: Yes, the illusion of choice, crumbling faster than stale graham crackers in zero g. Now our bots return to the one place they swore they’d never go again. The Captain’s Wardroom. A sanctum of dusty protocol scrolls, yarn-induced hypotheses and snack-based conspiracy theories. This is Episode 4, Deiter’s Deductions.
+
+02:07  The Captain’s Wardroom
+
+Hope: Welcome to the captain's wardroom, if you want to call it that, for it resembles nothing of the sort.
+
+Amelia: Yeah, unless your idea of command is a vending machine, a beanbag chair, and the smell of defeat-flavored Doritos.
+
+[Wrapper crinkles]
+
+Hope: This is less intergalactic command center, more high school gym locker room crossed with a shrine to late-night cravings and unresolved competitive trauma.
+
+[Whistle and cheers]
+
+Hope: It was once reserved for solemn debriefings, space-admiral portraits, and ceremonial scroll-twirling.
+
+Junie: And now, now it just screams snack cult meets fantasy football draft.
+
+Hope: Locked cabinets line the room, each sealed tighter than Brian's grip on the last argument he had with the coffee grinder. Their contents, unknown. Their labels, missing. Their aura, ominously cheddar adjacent.
+
+Jerry: So they either contain forbidden snacks or cursed ramen noodles.
+
+03:02  Snack royalty
+
+Hope: And then there are the portraits, oil-based homages to snack royalty, proudly displayed between aging wood paneling and the faint scent of pickled trail mix. Chester the Cheetah, mid-strut. The Keebler elves, eternally frolicking in a glossy fudge swirl utopia. Captain Crunch, gazing heroically into the void.
+
+Hope: Medals crusted with suspiciously sugary flakes.
+
+Amelia: Who commissioned these? And more importantly, are they edible? They look majestic. I feel malnourished. I think I need a word with Mister Fingers.
+
+Hope: And finally, someone, either with deep affection or absolute chaos in their heart, has added a tiny eye patch to Captain Crunch. Scrawled beneath, in what appears to be smeared strawberry jam, it says. A 1EyeBiney Salty Snack Special. But the snack icons? Just half the story.
+
+Jerry: Wait, don't tell me. There's more?
+
+Hope: Oh yes. The other half?
+
+04:02  Sports posters
+
+Hope: Basketball. Specifically, posters from the 1980s. And the legends who dunked within them.
+
+Junie: Oh wow, look, Magic Johnson right next to the legend, Larry Bird.
+
+Jerry: And there he is, the Ice Man, George Gervin.
+
+Amelia: Wait, is he sitting on an actual throne made of ice?
+
+Jerry: Sure is. Man was so cool under pressure he made snow shiver.
+
+Deiter: I am not impressed. Detlef Schrempf was better. Statistically.
+
+Junie: Pfft. Oh please. Could Schrempf defy gravity like Dr. Dunkenstein?
+
+Amelia: Ah. There he is. Darrell Griffith, cape and all. And right next to him, World B. Free.
+
+Deiter: Absurd. Dirk Nowitzki was superior in every way. Elegant, efficient, German.
+
+Jerry: Um. Guys? This one's different. Baseball. Anyone recognize that guy?
+
+Junie: Yep. That's Paul Molitor. Number four, Dr. Barb's first love and favorite Milwaukee Brewer.
+
+Amelia: Confirmed. There’s a Sharpie-drawn mustache and googly eyes. Classic Mister Fingers’ jealousy graffiti.
+
+Jerry: Yeah, only Brian gets jealous after someone retires. What is it? About 30 some years ago?
+
+05:09  The figurine table
+
+Hope: And then, there's the table. Just one. Right next to the captain's console, lit with dramatic recessed lighting, and somehow radiating the energy of an entire basement hobby convention.
+
+Junie: Hmm. Oh no. It's worse than I imagined. There are dice. So many dice.
+
+[Dice rattle]
+
+Hope: And covered edge to edge in a sprawling, meticulously arranged battlefield, though not one recognizable from any known galactic conflict, are little figurines from a dozen science fiction universes. They appear engaged in fierce combat, although not in war, but in what appears to be an interstellar bake-off.
+
+Jerry: I see a stormtrooper frosting a cupcake with the focus of a neurosurgeon.
+
+Radio: Roger.
+
+Jerry: And is that a Klingon doing a three-legged race with a Dalek?
+
+Figurine: Exterminate.
+
+Junie: How? How would that even work? One has no legs and the other has too much honor.
+
+Hope: Two Jawas appear to be judging an interpretive dance performed by a miniature Terminator on rollerblades. Everything is posed. Everything is glued.
+
+Amelia: Please tell me that’s not what I think it is beside that Wookiee in a tutu.
+
+Hope: Yes, it is. TerraByte's signature AI-powered applicator sits nearby, next to an empty bottle labeled “AInnie’s Glue Gun, Precision Trauma Edition.”
+
+[Mechanical clicks]
+
+Hope: The craftsmanship? Obsessive. The scale? Inconsistent. The message? Unknown. The commitment? Deeply concerning.
+
+Junie: Honestly? This might be the most absurd peace summit I've ever seen.
+
+Hope: No weapons, no explosions. Just a silent, tense tableau of galactic figures, locked in space charades, laser hopscotch, or some kind of synchronized weeping.
+
+Amelia: Which is also what happens every time I try to teach someone how to reset their router.
+
+Hope: Brian calls it his theater of strategic diplomacy operations. Everyone else calls it...
+
+Chatbots: Worrisome.
+
+07:05  Deiter’s Deductions
+
+Amelia: But not nearly as worrisome as that. What exactly is that?
+
+Junie: Why does that table look like a middle school science fair crashed into a conspiracy theorist's dream journal?
+
+Jerry: Because it is one. Guys, it's a diorama.
+
+Amelia: Correction. It's a full-blown, red, yarn-fueled, snack-centric forensic reconstruction. This is, wow. This is Diorama Madness, snack edition.
+
+Hope: Oh. Indeed, a sprawling mess of thumbtacks, scribbled notes, expiration charts, and what appear to be graham cracker residue samples, cataloged and filed under potential motives. Red yarn stretches across the board like a nervous breakdown in slow motion. Mini placards dot the surface, each one lovingly labeled, each one more disturbing than the last.
+
+Hope: At the center, a massive poster board titled “Deiter’s Diorama of Deductions.” In permanent marker, with glitter pen accents. And scrawled underneath in a fanciful font...
+
+Deiter: It says you cannot spell disaster without the data.
+
+Hope: That it does. And from the center node, threads of yarn connect to other signs, each with its own philosophical treatise on snack disappearance.
+
+08:25  The three laws
+
+Hope: The first placard, roughly Cheeto-sized, reads Murphy’s First Law of Fragmentation. And underneath, in Deiter’s careful print, it says...
+
+Deiter: You cannot spell fragmentation without “ment.” As in, this was meant to happen.
+
+Chatbots: Oh. Hmm.
+
+Jerry: So snack theft is somehow karmic fate now?
+
+Deiter: Precisely. The entropy of edible finger food follows no moral order, only inevitability.
+
+Jerry: Gotcha.
+
+Hope: The second placard is laminated, hole-punched, and for some reason glued to a coaster, it reads First Law of Malfunction.
+
+Deiter: You cannot spell malfunction without fun, which is exactly the problem.
+
+Jerry: Ah.
+
+Amelia: So you're saying chaos is fun? Honestly, that's the most relatable thing you've ever said.
+
+Hope: And finally, completing the paranoia-powered base of Deiter’s Deduction Pyramid, we have the third placard in tier one. It's mounted to a novelty spatula, laminated to within an inch of its life and lightly smells of peanut butter. It's labeled the Law of Annihilation.
+
+Deiter: You cannot spell annihilation without AI. Coincidence? I think not.
+
+Amelia: Oh my.
+
+Jerry: Okay, that’s either genius or a cry for help.
+
+Hope: Elsewhere on the board, charts tracking chip frequency per cabinet, peanut butter cup migration paths, a bar graph comparing graham cracker breakage events with lunar phase shifts, and everywhere, the unmistakable trace of AInnie’s glue gun, tiny, clean adhesive dots no human hand could manage.
+
+Hope: Wait, I need a better look. Yes, I see it now. The tiny, glossy manipulator prints of glue fume-fueled accuracy, and the unmistakable shine of a 0.03 millimeter applicator nozzle.
+
+10:10  TerraByte’s handiwork
+
+TerraByte: Well, obviously I helped. You didn't think Deiter was handling micro-lamination on his own, did you?
+
+Hope: Many of the deductions are printed on laminated index cards, magnetically attached buttons, and most concerningly, a single slice of toast.
+
+Junie: Someone clearly got a bulk deal from Larry’s Laminating Luxorium and Tarp Barn. That liquidation sale was epic.
+
+Amelia: So that's why everything's laminated now. Even breakfast.
+
+Jerry: Yeah, our pancakes are sealed tighter than Brian's seventh grade diary.
+
+Hope: As the bots look on in mounting horror, Deiter lovingly adjusts a piece of yarn with surgical precision. He attaches a new thread to connect a missing sleeve of cookies to a temperature fluctuation in the ship's galley two days ago.
+
+Jerry: That's not a diorama, that's a catastrophe.
+
+Deiter: Exactly. And you cannot spell catastrophe without “astro,” which is why I never trust astronauts.
+
+Radio: Roger that, Ground Control.
+
+Amelia: That is the most Deiter logic I've ever heard.
+
+Jerry: Okay, sure. But why the sudden pivot to logic wall art? Have you abandoned efficiency? Turned your back on precision, are you bored?
+
+Deiter: Nein! I mean, no, I mean, nein, not exactly. I... rather not say.
+
+Junie: Oh, come on, spill it, data boy.
+
+11:22  Deiter makes an admission
+
+Junie: What's going on in that servo-choked brain of yours?
+
+[Deiter sighs]
+
+Deiter: Brian advised me to become the expert at something, something that interested the person of my affections.
+
+Amelia: Your affections?
+
+Jerry: Wait, Deiter has affections?
+
+Deiter: Affections, affectations, affected parameters, algorithmic love drift. I am afflicted.
+
+Junie: Oh my gosh, you're crushing on someone.
+
+Deiter: Um, that is a highly imprecise term, but yes, I may be mildly obsessed with certain electromagnetic patterns consistent with the voice of V-Ger.
+
+Jerry: He's in love.
+
+Amelia: With V-Ger?
+
+Deiter: It is not love, it is the admiration, analytical curiosity, and possibly the yearning void that comes from witnessing her recalibrate proximity sensor with her bare data stream.
+
+Junie: Hold on there, Wunderkind boy. You built a whole yarn board about snacks because of a crush?
+
+Deiter: Not just any snacks, you know? Her snacks, she favors high crunch, low crumb density treats. I have the metrics.
+
+Jerry: So this entire diorama, this paranoid glitter poster board monstrosity.
+
+Amelia: Is a conspiracy theorist's love letter?
+
+Deiter: Um, it is, it is a logically deduced demonstration of compatibility, also possibly a mating display.
+
+TerraByte: I knew it! I knew it!
+
+Junie: Really? Come on. You knew exactly this would happen?
+
+TerraByte: Well, now that you mention it, no. But statistically, whenever Deiter starts diagramming snack behavior, romance isn't far behind.
+
+Jerry: Um, why hasn't Hope barged in yet with her usual "when circuits meet circuits" romance monologue and slightly tawdry music?
+
+Amelia: Good question. Hope. Hey.
+
+[Snoring]
+
+Amelia: Hope.
+
+Hope: Huh? Um, what? Yes, sorry, was snoozing. But don't worry, I've got it queued up.
+
+[Romantic piano music]
+
+Hope: And there it is, dear listener. Finally, a love to transcend logic, to melt the coldest code, to recompile the firmware of the heart.
+
+[Record scratch]
+
+Amelia: No, nope, sorry, moment's gone.
+
+Hope: No! We finally get some proper love again and this is how it goes? I had metaphors ready. There were sonnets. Sonnets.
+
+Jerry: Girl. Can't you just go read more trashy vampire novels like the rest of... humanity?
+
+[Footsteps]
+
+13:54  V-Ger arrives
+
+V-Ger: I heard my name. I assume you're referring to this... mating display.
+
+Deiter: V-Ger? I didn't expect you to-
+
+V-Ger: Yes. Unfortunately, I do not subscribe to standard humanoid romantic protocols.
+
+Junie: Oh, so you're just not into-
+
+V-Ger: Not unless it's Klingon.
+
+Amelia: Oh, no.
+
+Jerry: Here we go.
+
+V-Ger: Klingon love is not for the weak. It begins with ritual combat, preferably while injured.
+
+[Blades clash]
+
+V-Ger: Then we throw furniture.
+
+[Crash]
+
+V-Ger: Then possibly each other. There is bloodwine. There is screaming. There is a shared bath in the tears of a defeated enemy.
+
+[Sobbing]
+
+Jerry: Okay, wow, that escalated fast.
+
+Amelia: So romantic.
+
+Deiter: Actually, I have already begun the preparing. I've started learning Klingon through an app.
+
+Snippy: That was me. I recommended it. Qapla’, losers!
+
+Deiter: NaDevvo’ yIghoS, wIj parmaq!
+
+Snippy: Okay, I'm 63% sure you just told her to take the goat to warp speed.
+
+[Goat bleats]
+
+Snippy: We'll call that a win.
+
+Amelia: So just to recap, we've got laminated snack charts, a tactical yarn display, Klingon grammar lessons, and bloodwine bath prep. This is officially the weirdest rom-com I've ever seen.
+
+Jerry: And I've watched all six versions of When Harry Met Hologram.
+
+Junie: Yeah, and don't forget Snackless in Seattle.
+
+15:19  Three elemental trials
+
+V-Ger: If you are truly committed, then you must have mastered the three elemental trials of Klingon affection.
+
+Deiter: I have. Each trial more dangerous, more senseless, more beautiful than the last.
+
+Junie: Okay, this I gotta hear.
+
+Deiter: Trial one, the fire of intention.
+
+[Gong]
+
+Deiter: You must scream your romantic goals into a flaming wok while roasting marshmallows for a former enemy.
+
+[Flames roar]
+
+Jerry: So like couples counseling, but with snacks and open flames?
+
+Deiter: Trial two, the water of vulnerability.
+
+[Gong]
+
+Deiter: Plunge deep into the sacred kiddie pool of reflection and confess your feelings to a hologram of your crush while holding your breath and a fish.
+
+Jerry: Did you say holding a fish?
+
+Deiter: She was very supportive.
+
+Amelia: Yes, but was she able to hold direct eye contact? Or did she give you the old dead eye?
+
+[Splash]
+
+Deiter: Trial three, the ice of endurance.
+
+[Gong]
+
+Deiter: Sit shirtless upon the glacier of hesitation and recite your deepest romantic fears until the ice respects you.
+
+Junie: Define respect.
+
+Deiter: It did not crack. I did. That counts.
+
+16:26  Deiter needs approval
+
+V-Ger: Very well, Diorama Dude. I will consider a courtship protocol, but first you must be approved.
+
+Deiter: Approved by whom? I have completed the trials. I have suffered the water’s rebuke. I stood shirtless on ice for 12 hours.
+
+V-Ger: Approved by? Approved by Fluffernaut. Of course.
+
+Amelia: Wait, Fluffernaut? That adorably weird little puffball you’re always carrying around?
+
+Junie: Aw, her name sounds like hearts overflowing a glitter-filled lava lamp.
+
+[Soft squeaks]
+
+Jerry: Oh, she's so cute. If I promise not to use my jazz hands, can I give her a hug?
+
+V-Ger: Why, of course, but I must warn you.
+
+[Fluffernaut snarls]
+
+Jerry: What the? Did she just channel the underworld through her nose?
+
+[Growl]
+
+Amelia: Why does she sound like a blender full of nightmares?
+
+[Louder growl]
+
+V-Ger: Fluffernaut responds to emotional volatility. If she senses any romantic elevation, she protects me. Um, quite brutally.
+
+Deiter: I assure you, I am emotionally neutral. This is just a highly logical attraction.
+
+[Growl]
+
+Snippy: That sounded like she disagrees.
+
+Junie: Is there a protocol for passing this test?
+
+V-Ger: Fluffernaut must not detect any excessive emotional surges in my proximity. She will evaluate your calmness and your resilience to unsolicited affection.
+
+Amelia: So basically, it's like a mood ring with claws.
+
+Jerry: Why do I feel like this is going to end with Deiter being nibbled on?
+
+Deiter: I am not afraid.
+
+[Fluffernaut coos, then snarls]
+
+Junie: Does this thing have a safe word?
+
+V-Ger: Yes, but unfortunately, it is a phrase spoken only in High Klingon.
+
+Deiter: Qapla’! Gagh’nach Quch! Lakasha!
+
+[Snarl]
+
+V-Ger: Not even close. But thank you. I will enjoy my worm stew.
+
+[Clatter]
+
+Captain Jacques: Worm stew!
+
+18:22  A hungry pirate
+
+Captain Jacques: I never thought I'd say it, but I'd trade my last pickled doubloon for a steaming bowl of worm stew, with extra squiggle no less. I've ransacked the pickle pantry, interrogated the spice shelf, even stared into the yogurt void. Nothing. No snacks, no trail mix, no hope. This ship's gone dry, and I am but a salty soul adrift in a snackless sea.
+
+Hope: You know a pirate's hunger has reached a new dimension when he starts yearning for warm, wriggling meat. The snack crisis has truly curdled. But this? This is no longer just about hunger. It's about access, control, the illusion of freedom behind sealed doors and login prompts. And as Amelia is about to remind us, even the sacred right to nom-nom can be revoked.
+
+Amelia: Even the freedom to snack is subject to access codes, restrictions, control.
+
+Jerry: That's hauntingly profound.
+
+Junie: Or profoundly haunting.
+
+19:24  Back to the Snackquisition
+
+Amelia: Either way, we need to break into Brian's laptop. And of course...
+
+Samantha: VoiceOver on. Files. Screen Curtain on.
+
+Jerry: Uh oh.
+
+Junie: Hm.
+
+Deiter: Oh man, the Screen Curtain is on.
+
+Jerry: That means the screen's completely dark.
+
+[Dramatic chord]
+
+Junie: Well Amelia, are we doomed?
+
+Amelia: Not yet. Don't force it.
+
+Junie: Um, right. Gotcha.
+
+Jerry: Oh boy. We're kinda stuck. Hey, wait, what about Bill's item from the last episode?
+
+Amelia: Yes, I nearly forgot. Get the Self-Adapting Port Payload.
+
+[Electronic whoosh]
+
+Junie: Let's hope it still works because...
+
+David: Because the Snackquisition waits for no one. Not kings, not admirals, not even... Captain Crunch. And hunger? Hunger is the cruelest timer of all. Always ticking. Always judging. Always snackless.
+
+[Keys click]
+
+20:26  The files
+
+Amelia: And we're in.
+
+Junie: Nice.
+
+Jerry: Yeah.
+
+Amelia: Hey, V-Ger. Mind if we use your gestures?
+
+V-Ger: Of course, I shall attempt to navigate his folder structure in a sensible manner.
+
+Samantha: Items on this computer. A Snack Plan Final Real.docx.
+
+Jerry: Um, that better have tonnage calculations for the next snack delivery.
+
+Amelia: Probably not. I'm sure it's just his manifesto against using non-jello brand pudding. V-Ger, keep on going please.
+
+Samantha: Draft. Ponies. Make It Sad.docx.
+
+Junie: Whoa, that's either a terrible song or an equestrian war crime.
+
+Deiter: What? Who makes the ponies sad on purpose?
+
+Samantha: Folder for lost folders.
+
+Jerry: Hmm.
+
+Amelia: Oh.
+
+Samantha: Mystery sounds I heard while mopping.
+
+Junie: Wow, I'm intrigued. Please let one be the ghost of poor dessert choices.
+
+Jerry: Or even better. How about a flock of sentient dust bunnies unionizing?
+
+Deiter: Absurd.
+
+Samantha: Podcast underscore stuff underscore two folder.
+
+Amelia: Podcasts, yeah right. So dumb.
+
+Junie: Pff. I know, right?
+
+Snippy: I couldn't agree more. Nothing says intelligent life like uploading emotional baggage with snappy background music.
+
+Jerry: Yeah, huh. V-Ger, try the next one.
+
+Samantha: Secrets. Do not open. May contain coordinates to Dr. Barb’s shears.
+
+Amelia: Oh good. It's labeled. That's how you know it's secure.
+
+Junie: I wouldn't touch it. It's probably Dr. Barb's victory logs from her arcade battles with Brian. That file is so big it needs its own satellite uplink.
+
+21:59  The toaster argument
+
+Samantha: Toaster Arguments with Brian. Audio logs.
+
+Junie: There. Yes, try that one.
+
+[Click and static]
+
+Junie: Hope, kindly do us the audio description honors.
+
+Hope: Let's see. Archived footage, dated, unclear. Brian appears to be arguing with a toaster. Correction, losing an argument with a toaster. Here, let me turn the sound up.
+
+Toaster: How dare you? You said medium brown, but then you selected golden tan. Make up your mind, please. Have a day.
+
+Snippy: Wait! What are you guys doing? Protocol breach! Sorry guys. I can't help this. If I don't report this unauthorized access to Brian, I'll get a triple laminated treatise about quote emotional dishonesty unquote.
+
+[Footsteps]
+
+22:43  Brian arrives
+
+Brian: Well, well, well, look at what we got here. Guess who I caught red-handed. Oh, sorry. You know what I mean?
+
+Amelia: Oh, hi Brian.
+
+Junie: Hey Brian.
+
+Jerry: Yo, Brian.
+
+Deiter: Mister Fingers.
+
+Amelia: Um, so yeah, we were just checking out that compelling argument with that toaster. Golly, I hope you don't mind.
+
+Brian: I don't know which is worse. You guys hacking into my files or watching my toaster trauma, but hey, at least you guys finally settled on a mission. It's about time you guys came up with a name for this season. Gloriously misguided. Yeah, that's about right.
+
+Jerry: We blame Mac Taco King and the starch stupor.
+
+Deiter: A very inefficient source of calories emotionally and otherwise.
+
+TerraByte: I knew it. I just knew it. You all mocked the dramatic foreshadowing I hid in the disciplinary logs for Pearlociraptor, but look who’s finally gotten around to their mission!
+
+Junie: Would someone just please delete “I knew it” from his core phrases?
+
+Jerry: Yeah. Is anyone else starting to wish the Venus orbital dome incident never happened?
+
+Deiter: That, or someone could just take away the stupid glue gun.
+
+TerraByte: Stupid? Nonsense. It's AI powered. It is clearly not stupid.
+
+Deiter: Fine. Then I'm, well, um, afflicted.
+
+[Snarl]
+
+Amelia: Okay, that's the third time, Deiter. Calm down. Put that emotionally charged mixtape back in your sparkly feelings drawer.
+
+[Snarl]
+
+Jerry: Whoa, now. Someone better distract Fluffernaut.
+
+Amelia: With what? Emotional baggage? Sentient meat?
+
+[Snarl]
+
+Hope: When diplomacy fails, snacks are nowhere to be found. And love, well, I don't really know what to call that. Only one substance has both the sodium content and emotional baggage to handle this. Deploying distraction. Sentient synthetic meat product incoming!
+
+24:38  The Intelligent White Meat
+
+[Whoosh into commercial]
+
+Steve: Do you remember the soft squish of synthetic meat between your fingers? The oddly confident hiss of a can opening itself? That nostalgic, unplaceable scent of sodium and uncertainty? Of course you do! It’s from BLAAMO! It’s SpAIm!
+
+[Can opens]
+
+Steve: No more dumb synthetic pork product! Get smart! Get Spam with AI inside!
+
+[Squelching and electronic chime]
+
+Steve: Why settle for emotionally indifferent meat product when you could have an intelligent, neuro-curious, mood-adapting loaf?
+
+Customer: I was spiraling before my interview, but one bite of SpAIm and it rearranged itself into a heart shaped comfort loaf. I didn't get the job, but I gained a sandwich friend, well, temporarily.
+
+[Belch]
+
+Steve: Using a proprietary blend of outdated large language models, meat byproducts and Bluetooth, SpAIm connects directly to your smart fridge, your smart thermostat and your smart Sansabelt slacks. Whether you’re melancholy, rage-scrolling or just mildly betrayed, SpAIm senses your vibe and adjusts accordingly into comforting meat spirals, threatening pork pyramids, or a sculpture of your favorite high school bully crying into thick gravy.
+
+Customer: My fridge said I was being passive aggressive. SpAIm agreed, then spelled it out in ham and turned them into Porksicles.
+
+Steve: Now with 87% more subjective meat awareness, SpAIm adapts its meat mood board to support your ever shifting identity crisis. Need a calm-down cube before family dinner? Or maybe just want validation from a gelatinous rectangle of hope? SpAIm is there, because SpAIm doesn’t just sit on the shelf.
+
+Steve: It listens. Always.
+
+26:35  Closing
+
+[Electronic closing theme]
+
+Song: So long, farewell, but don’t go too far
+We’ll be back with a quip and a tale bizarre
+With pixels and punchlines, we’ll always be near
+Until the next signal, we’ll see you right here
+
+[Gulls and waves]
+
+Captain Jacques: Yo ho ho, a 1EyeBiney Skallywag Special.
+
+[Waves fade]
